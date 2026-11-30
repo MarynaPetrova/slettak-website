@@ -18,7 +18,7 @@ GUIDES = [
     dict(url='/senke-taket/', title='Senke taket og skjule rør og ledninger', desc='Slik skjuler du rør, kabler og ujevnheter uten å bygge nytt himlingstak.', img='/eksempler/sort-skyggefuge-vindu.jpg', cat='tak'),
     dict(url='/lys-i-taket/', title='Lys i taket: lyslinjer, LED-lister og spotter', desc='Hvilke typer lys som kan bygges inn i taket, og hva som passer hvor.', img='/eksempler/kjokken-oy-lyslinjer.jpg', cat='lys'),
     dict(url='/strekktak-barnerom/', title='Et tak barna gleder seg til å se på', desc='Lys, farger og et glatt tak på barnerommet.', img='/eksempler/lyslinjer-trekant.jpg', cat='lys'),
-    dict(url='/strekktak-bad/', title='Strekktak på bad', desc='Et tak som tåler fukt og er ferdig på én dag.', img='/spotlights.jpg', cat='bad'),
+    dict(url='/strekktak-bad/', title='Strekktak på bad', desc='Et tak som tåler fukt og er ferdig på én dag.', img='/eksempler/bad-blankt-strekktak.jpg', cat='bad'),
     dict(url='/oppussing-etter-boligkjop/', title='Nytt tak før du flytter inn', desc='Hvorfor det lønner seg å gjøre taket mens rommene er tomme.', img='/eksempler/kjokken-magnetskinne.jpg', cat='bolig'),
     dict(url='/strekktak-bygard-oslo/', title='Nytt tak i bygårdsleilighet', desc='Høye, skjeve og sprukne tak i gamle bygårder.', img='/eksempler/B-lysramme-lysekrone.jpg', cat='tak'),
     dict(url='/strekktak-kontor/', title='Nytt tak i kontor og butikk', desc='Tak på én dag, uten å stenge i flere uker.', img='/eksempler/3-lyslinjer.jpg', cat='strekktak'),
