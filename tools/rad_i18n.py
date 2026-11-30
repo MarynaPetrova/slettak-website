@@ -27,7 +27,7 @@ UI = {
 
 T = {
 'mugg-i-taket-bad': {
- 'image': '/glossy.jpg',
+ 'image': '/spotlights.jpg',
  'en': dict(slug='mould-on-bathroom-ceiling', title='Mould and peeling paint on the bathroom ceiling: cause and fix | TakNova',
    desc='Black spots and peeling paint on the bathroom ceiling almost always come from damp air that cannot get out. How to find the cause, remove mould and stop it coming back.',
    h1='Mould and peeling paint on the bathroom ceiling', card='Mould on the bathroom ceiling', hint='For example: paint peeling on the bathroom ceiling, about 5 m²',

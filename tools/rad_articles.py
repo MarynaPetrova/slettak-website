@@ -6,6 +6,7 @@ CATEGORIES = {
     'bad': 'Bad og våtrom',
     'bolig': 'Kjøp, salg og flytting',
     'strekktak': 'Strekktak forklart',
+    'interior': 'Interiør og inspirasjon',
     'nytt': 'Nytt om oppussing og interiør',
 }
 
@@ -17,7 +18,7 @@ GUIDES = [
     dict(url='/senke-taket/', title='Senke taket og skjule rør og ledninger', desc='Slik skjuler du rør, kabler og ujevnheter uten å bygge nytt himlingstak.', img='/eksempler/sort-skyggefuge-vindu.jpg', cat='tak'),
     dict(url='/lys-i-taket/', title='Lys i taket: lyslinjer, LED-lister og spotter', desc='Hvilke typer lys som kan bygges inn i taket, og hva som passer hvor.', img='/eksempler/kjokken-oy-lyslinjer.jpg', cat='lys'),
     dict(url='/strekktak-barnerom/', title='Et tak barna gleder seg til å se på', desc='Lys, farger og et glatt tak på barnerommet.', img='/eksempler/lyslinjer-trekant.jpg', cat='lys'),
-    dict(url='/strekktak-bad/', title='Strekktak på bad', desc='Et tak som tåler fukt og er ferdig på én dag.', img='/eksempler/detalj-lyslist-pendler.jpg', cat='bad'),
+    dict(url='/strekktak-bad/', title='Strekktak på bad', desc='Et tak som tåler fukt og er ferdig på én dag.', img='/spotlights.jpg', cat='bad'),
     dict(url='/oppussing-etter-boligkjop/', title='Nytt tak før du flytter inn', desc='Hvorfor det lønner seg å gjøre taket mens rommene er tomme.', img='/eksempler/kjokken-magnetskinne.jpg', cat='bolig'),
     dict(url='/strekktak-bygard-oslo/', title='Nytt tak i bygårdsleilighet', desc='Høye, skjeve og sprukne tak i gamle bygårder.', img='/eksempler/B-lysramme-lysekrone.jpg', cat='tak'),
     dict(url='/strekktak-kontor/', title='Nytt tak i kontor og butikk', desc='Tak på én dag, uten å stenge i flere uker.', img='/eksempler/3-lyslinjer.jpg', cat='strekktak'),
@@ -141,7 +142,7 @@ faq=[
 ]),
 # ---------------------------------------------------------------- 4
 dict(
-slug='mugg-i-taket-bad', cat='bad', image='/glossy.jpg',
+slug='mugg-i-taket-bad', cat='bad', image='/spotlights.jpg',
 alt='Blankt, glatt tak på bad',
 title='Mugg og flassende maling i taket på badet: årsak og løsning | TakNova',
 desc='Svarte prikker og maling som flasser i baderomstaket skyldes nesten alltid fukt som ikke kommer ut. Slik finner du årsaken, vasker bort mugg og hindrer at det kommer igjen.',
@@ -178,3 +179,5 @@ from rad_articles_extra import EXTRA
 ARTICLES = ARTICLES + EXTRA
 from rad_articles_dec import DEC
 ARTICLES = ARTICLES + DEC
+from rad_articles_interior import INTERIOR
+ARTICLES = ARTICLES + INTERIOR
