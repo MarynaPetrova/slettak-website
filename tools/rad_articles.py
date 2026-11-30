@@ -142,8 +142,8 @@ faq=[
 ]),
 # ---------------------------------------------------------------- 4
 dict(
-slug='mugg-i-taket-bad', cat='bad', image='/spotlights.jpg',
-alt='Blankt, glatt tak på bad',
+slug='mugg-i-taket-bad', cat='bad', image='/eksempler/bad-matt-tak-lyslinje.jpg',
+alt='Bad med matt hvitt strekktak, spotter og LED-lys langs taket',
 title='Mugg og flassende maling i taket på badet: årsak og løsning | TakNova',
 desc='Svarte prikker og maling som flasser i baderomstaket skyldes nesten alltid fukt som ikke kommer ut. Slik finner du årsaken, vasker bort mugg og hindrer at det kommer igjen.',
 h1='Mugg og flassende maling i taket på badet: årsak og løsning',

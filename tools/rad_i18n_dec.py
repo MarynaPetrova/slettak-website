@@ -53,7 +53,7 @@ T_DEC = {
       ('Should you have spotlights above the bed?', 'Preferably not. You lie looking up, and spotlights right above the bed cause glare. Move the light towards the walls or use indirect light.'),
       ('How do you light a bedroom with a sloped ceiling?', 'Light lines that follow the ceiling, or hidden LED along the low side walls. Plan the light before the ceiling is closed.')])},
 
-'tak-pa-bad': {'image': '/spotlights.jpg', 'date': '2026-11-30', 'en': dict(
+'tak-pa-bad': {'image': '/eksempler/bad-blankt-tak-servant.jpg', 'date': '2026-11-30', 'en': dict(
  slug='bathroom-ceiling-options', updated=U,
  title='Which bathroom ceiling? Paint, panels, boards or a stretch ceiling | TakNova',
  desc='Renewing the bathroom ceiling? How paint, panels, wet-room boards and stretch ceilings compare on moisture, time and upkeep, and what to watch out for whatever you choose.',
