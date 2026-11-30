@@ -58,4 +58,43 @@ faq=[
 ('Synes hullene i duken?', 'På vanlig avstand ser duken ut som et glatt tak. Helt nær kan du se de små hullene.'),
 ('Hjelper det mot støy fra naboen over?', 'Nei. En akustisk duk demper ekko inne i rommet. Den er ikke laget for å stoppe lyd mellom etasjer.'),
 ]),
+# ---------------------------------------------------------------- 30.11
+dict(
+slug='strekktak-fordeler-ulemper', cat='strekktak', image='/eksempler/sort-skyggefuge-vindu.jpg',
+date='2026-11-30', date_text='30. november 2026',
+alt='Mørkt strekktak med skyggefuge ved et vindu',
+title='Strekktak: fordeler og ulemper du bør kjenne til | TakNova',
+desc='Vurderer du strekktak? Her er fordelene og ulempene: takhøyde, skarpe gjenstander, lys, lukt, pris og om man kan male duken. Pluss spørsmålene du bør stille før du bestiller.',
+h1='Strekktak: fordeler og ulemper før du bestemmer deg',
+card='Strekktak: fordeler og ulemper', teaser='Det som er bra med strekktak, det som er mindre bra, og hva du bør spørre om før du bestiller.',
+form_hint='For eksempel: vurderer strekktak i stua, ca. 25 m²',
+related=['/hva-er-strekktak/', '/strekktak-pris/', '/lys-i-taket/', '/rad/belysning-stue/'],
+lead='Mange som vurderer strekktak, leter etter erfaringer fra andre. Det er lurt. Her har vi samlet det som er bra med strekktak, og det som er mindre bra, så du kan vurdere om det passer i ditt rom.',
+short='<ul><li>Fordeler: glatt tak uten sprekker og skjøter, ingen sparkling eller maling, et vanlig rom er som regel ferdig på én dag, duken tåler fukt, og lys kan bygges inn.</li><li>Ulemper: taket blir noen centimeter lavere, duken tåler ikke skarpe gjenstander, den kan ikke males, og lys og tunge lamper må planlegges før montering.</li><li>Spør alltid om dokumentasjon på brannklasse og om samsvarserklæring for det elektriske.</li></ul>',
+body="""<h2>Hva er strekktak?</h2>
+<p>Strekktak er en tynn, sterk duk som spennes mellom profiler langs veggene, noen centimeter under det gamle taket. Det gamle taket blir sittende. Les mer i <a href="/hva-er-strekktak/">Hva er strekktak?</a></p>
+<h2>Fordelene</h2>
+<p><strong>Glatt flate.</strong> Duken spennes helt jevn, uten skjøter i de fleste rom. Du får et tak som ser nymalt ut, og det holder seg slik.</p>
+<p><strong>Ingen sparkling, sliping eller maling.</strong> Du slipper støv i hele boligen og dager med tørketid. Et vanlig rom er som regel ferdig på én dag.</p>
+<p><strong>Sprekkene kommer ikke tilbake.</strong> Duken henger fritt under det gamle taket, så bevegelser i gamle plater og puss synes ikke. Har du sprekker som dukker opp hver vinter, løser det problemet med utseendet. Årsaken må likevel sjekkes hvis det er fukt eller lekkasje. Se også <a href="/rad/sprekker-i-taket/">Sprekker i taket</a>.</p>
+<p><strong>Tåler fukt.</strong> Duken tar ikke opp fukt og passer på bad og vaskerom. En PVC-duk kan også holde igjen vann ved en lekkasje fra etasjen over, slik at vannet kan tappes ut.</p>
+<p><strong>Lys i taket.</strong> Spotter, lyslinjer og skjult LED felles rett inn i duken. Duken sprekker ikke, gulner ikke og skal aldri males.</p>
+<h2>Ulempene</h2>
+<p><strong>Taket blir lavere.</strong> Profilene festes noen centimeter under det gamle taket, og med innebygde spotter eller lyslinjer trengs mer plass over duken. Hvor mye, avhenger av lyset du velger. Har du lav takhøyde fra før, bør du ta det opp på befaringen.</p>
+<p><strong>Duken tåler ikke skarpe gjenstander.</strong> En champagnekork eller et kosteskaft kan lage hull. Et hull i duken kan ikke sparkles og males over slik som i gips.</p>
+<p><strong>Du kan ikke male om.</strong> Vil du ha en annen farge om noen år, må det spennes en ny duk. Derfor lønner det seg å tenke gjennom farge og overflate før bestilling.</p>
+<p><strong>Lys må planlegges på forhånd.</strong> Spotter og lyslinjer trenger fester og kabler over duken, og det er enklest å bestemme plasseringen før duken settes opp. Det samme gjelder tunge lamper og lysekroner, som trenger et feste i det gamle taket. Fast elektrisk anlegg skal kobles av et registrert elektroforetak.</p>
+<p><strong>Svak lukt de første dagene.</strong> Rett etter montering kan duken lukte litt. Lukten forsvinner vanligvis i løpet av noen dager når du lufter.</p>
+<p><strong>Prisen.</strong> Maler du taket selv, betaler du mindre i kroner. Strekktak koster fra 900 kr/m² ferdig montert inkl. mva. Regnestykket endrer seg når du tar med sparkling, sliping, to strøk maling og dagene med rydding. Se priseksempler i <a href="/strekktak-pris/">Hva koster strekktak?</a></p>
+<h2>Kan man male et strekktak?</h2>
+<p>Nei. Duken er ikke laget for maling, og maling ødelegger den jevne overflaten. Skal taket ha en ny farge, spennes en ny duk.</p>
+<h2>Hva bør du spørre om før du bestiller?</h2>
+<ul><li>Hvilken brannklasse har duken, og får du dokumentasjon på den?</li><li>Hvem kobler lyset, og får du samsvarserklæring?</li><li>Er prisen fast, og hva er inkludert?</li><li>Hvor mye lavere blir taket med lyset du ønsker?</li><li>Hva gjør firmaet hvis duken blir skadet senere?</li></ul>
+<p>Får du klare svar på disse spørsmålene, har du et godt grunnlag for å bestemme deg. Vil du at vi ser på rommet ditt, er befaringen gratis og uforpliktende.</p>""",
+faq=[
+('Hva er ulempene med strekktak?', 'Taket blir noen centimeter lavere, duken tåler ikke skarpe gjenstander, den kan ikke males, og lys og tunge lamper må planlegges før montering.'),
+('Kan man male strekktak?', 'Nei. Duken er ikke laget for maling. Skal taket ha ny farge, spennes en ny duk.'),
+('Hvor mye senkes taket med strekktak?', 'Noen centimeter. Med innebygde spotter eller lyslinjer trengs mer plass. Det avhenger av lyset du velger, og vi måler det på befaringen.'),
+('Lukter strekktak?', 'Rett etter montering kan duken ha en svak lukt. Den forsvinner vanligvis i løpet av noen dager når du lufter.'),
+]),
 ]

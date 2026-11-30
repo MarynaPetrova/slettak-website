@@ -114,7 +114,7 @@ def build_article(a):
     try:
         from rad_i18n import UI as _UI, T as _T
         if a['slug'] in _T:
-            alts = ''.join(f'<link rel="alternate" hreflang="{l}" href="{SITE}{_UI[l]["base"]}{_T[a["slug"]][l]["slug"]}/">' for l in _UI)
+            alts = ''.join(f'<link rel="alternate" hreflang="{l}" href="{SITE}{_UI[l]["base"]}{_T[a["slug"]][l]["slug"]}/">' for l in _UI if l in _T[a['slug']])
             alts = f'<link rel="alternate" hreflang="nb" href="{url}">' + alts + f'<link rel="alternate" hreflang="x-default" href="{url}">'
             page = page.replace('</head>', alts + '</head>', 1)
     except ImportError:
