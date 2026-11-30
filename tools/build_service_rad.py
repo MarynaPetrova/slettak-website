@@ -15,10 +15,7 @@ e = html.escape
 START, END = '<!--rad-om-dette-->', '<!--/rad-om-dette-->'
 CSS = '<link rel="stylesheet" href="/rad-cards.css?v=1">'
 
-# Bilder som viser samme rom i ulike utsnitt, regnes som samme bilde.
-SAME_SCENE = [
-    {'/eksempler/1-soverom-kutt.jpg', '/eksempler/detalj-lyslist-pendler.jpg'},
-]
+from rad_scene import SAME_SCENE
 
 # side -> kategorier i prioritert rekkefølge
 PAGES = {

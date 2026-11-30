@@ -46,7 +46,13 @@ def build(key, lang):
     faq = ''.join(f'<details class="rfaq"><summary>{e(q)}</summary><p>{a}</p></details>' for q, a in d['faq'])
     ld = [{"@context": "https://schema.org", "@type": "Article", "headline": d['h1'], "description": d['desc'], "image": SITE + T[key]['image'], "datePublished": T[key].get("date", "2026-11-22"), "dateModified": T[key].get("date", "2026-11-22"), "inLanguage": lang, "mainEntityOfPage": url, "author": ORG, "publisher": ORG}, bc,
           {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": re.sub('<[^>]+>', '', a)}} for q, a in d['faq']]}]
-    others = ''.join(card(lang, k) for k in T if k != key and lang in T[k])
+    from rad_scene import scene
+    used = {scene(T[key]['image'])}; picked = []
+    for k in sorted([k for k in T if k != key and lang in T[k]], key=lambda k: T[k].get('date', '2026-11-22'), reverse=True):
+        if scene(T[k]['image']) in used: continue
+        picked.append(k); used.add(scene(T[k]['image']))
+        if len(picked) == 4: break
+    others = ''.join(card(lang, k) for k in picked)
     form = f'''<aside class="rcta" id="befaring"><h2>{e(u['cta_h'])}</h2><p>{e(u['cta_p'])}</p><form class="rform" action="https://formsubmit.co/taknova.norge@gmail.com" method="POST">
 <input type="hidden" name="_next" value="https://taknova.com/takk"><input type="hidden" name="_subject" value="{e('['+lang.upper()+'] '+d['card'])} | taknova"><input type="hidden" name="_captcha" value="false"><input type="hidden" name="kilde" value="{url}"><input type="hidden" name="sprak" value="{lang}"><input type="text" name="_honey" value="" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
 <label>{u['name']}<input name="name" required autocomplete="name"></label><label>{u['phone']}<input name="phone" type="tel" required autocomplete="tel" placeholder="+47 ..."></label>
