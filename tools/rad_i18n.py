@@ -116,4 +116,38 @@ T = {
         ('W jakiej kolejności robić remont?', 'Od góry do dołu: najpierw elektryk, potem sufity, potem ściany, na końcu podłogi. Zakończ gruntownym sprzątaniem przed przyjazdem mebli.'),
         ('Ile trwa montaż nowego sufitu?', 'Sufit napinany w zwykłym pokoju montuje się zwykle w jeden dzień. Membranę robi się na wymiar, więc trzeba ją zamówić z wyprzedzeniem.')]),
 },
+'strekktak-fordeler-ulemper': {
+ 'image': '/eksempler/sort-skyggefuge-vindu.jpg', 'date': '2026-11-30',
+ 'en': dict(slug='stretch-ceiling-pros-and-cons', updated='Updated 30 November 2026',
+  title='Stretch ceilings: pros and cons before you decide | TakNova',
+  desc='Thinking about a stretch ceiling in Norway? The pros and cons: ceiling height, sharp objects, lighting, smell, price and whether you can paint it. Plus what to ask before you order.',
+  h1='Stretch ceilings: pros and cons before you decide',
+  card='Stretch ceilings: pros and cons', hint='For example: thinking about a stretch ceiling in the living room, about 25 m²',
+  lead='If you are considering a stretch ceiling, it makes sense to look for other people’s experience first. Here is what is good about stretch ceilings and what is less good, so you can judge whether one suits your room.',
+  short='<ul><li>Pros: a smooth ceiling with no cracks or joints, no filling or painting, a normal room is usually done in one day, the membrane handles moisture, and lights can be built in.</li><li>Cons: the ceiling ends up a few centimetres lower, the membrane does not like sharp objects, it cannot be painted, and lights and heavy fittings must be planned before installation.</li><li>Always ask for documentation of the fire class and for a declaration of conformity (samsvarserklæring) for the electrical work.</li></ul>',
+  body="""<h2>What is a stretch ceiling?</h2>
+<p>A stretch ceiling (strekktak in Norwegian) is a thin, strong membrane stretched between profiles along the walls, a few centimetres below the old ceiling. The old ceiling stays where it is.</p>
+<h2>The pros</h2>
+<p><strong>A smooth surface.</strong> The membrane is stretched completely flat, with no joints in most rooms. The ceiling looks freshly painted and stays that way.</p>
+<p><strong>No filling, sanding or painting.</strong> You avoid dust all over the home and days of drying time. A normal room is usually finished in one day.</p>
+<p><strong>Cracks do not come back.</strong> The membrane hangs free below the old ceiling, so movement in old boards and plaster does not show. If cracks reappear every winter, this solves how the ceiling looks. If there is damp or a leak, the cause still has to be checked.</p>
+<p><strong>Handles moisture.</strong> The membrane does not absorb moisture, so it works in bathrooms and laundry rooms. A PVC membrane can also hold back water from a leak in the flat above, so the water can be drained out.</p>
+<p><strong>Lights in the ceiling.</strong> Spotlights, light lines and hidden LED strips are set straight into the membrane. It does not crack or turn yellow and never needs painting.</p>
+<h2>The cons</h2>
+<p><strong>The ceiling gets lower.</strong> The profiles are fixed a few centimetres below the old ceiling, and built-in spotlights or light lines need more space above the membrane. How much depends on the lighting you choose. If your ceiling is already low, bring it up during the free site visit (befaring).</p>
+<p><strong>Sharp objects can damage it.</strong> A champagne cork or a broom handle can make a hole. A hole in the membrane cannot be filled and painted over the way plasterboard can.</p>
+<p><strong>You cannot repaint it.</strong> If you want a different colour in a few years, a new membrane has to be fitted. So it pays to think about colour and finish before you order.</p>
+<p><strong>Lights must be planned in advance.</strong> Spotlights and light lines need fixings and cables above the membrane, and it is easiest to decide where they go before the membrane goes up. The same applies to heavy lamps and chandeliers, which need a fixing in the old ceiling. In Norway, fixed electrical installations must be connected by a registered electrical company.</p>
+<p><strong>A faint smell for the first few days.</strong> Right after installation the membrane can smell a little. The smell usually goes away within a few days if you air the room.</p>
+<p><strong>The price.</strong> Painting the ceiling yourself costs less in kroner. Our stretch ceilings start at NOK 900 per m², installed, VAT included. The comparison changes once you count filling, sanding, two coats of paint and the days of cleaning up.</p>
+<h2>Can you paint a stretch ceiling?</h2>
+<p>No. The membrane is not made for paint, and paint ruins the smooth surface. If you want a new colour, a new membrane is fitted.</p>
+<h2>What to ask before you order</h2>
+<ul><li>What fire class does the membrane have, and can you get documentation?</li><li>Who connects the lights, and will you get a declaration of conformity (samsvarserklæring)?</li><li>Is the price fixed, and what does it include?</li><li>How much lower will the ceiling be with the lighting you want?</li><li>What will the company do if the membrane is damaged later?</li></ul>
+<p>If you get clear answers to these questions, you have a good basis for your decision. If you would like us to look at your room, the site visit is free and with no obligation.</p>""",
+  faq=[('What are the downsides of a stretch ceiling?', 'The ceiling ends up a few centimetres lower, the membrane does not like sharp objects, it cannot be painted, and lights and heavy fittings must be planned before installation.'),
+   ('Can you paint a stretch ceiling?', 'No. The membrane is not made for paint. If you want a new colour, a new membrane is fitted.'),
+   ('How much lower does the ceiling get?', 'A few centimetres. Built-in spotlights or light lines need more space. It depends on the lighting you choose, and we measure it during the site visit.'),
+   ('Does a stretch ceiling smell?', 'Right after installation the membrane can have a faint smell. It usually goes away within a few days if you air the room.')]),
+},
 }
