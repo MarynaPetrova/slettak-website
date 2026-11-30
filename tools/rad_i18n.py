@@ -151,3 +151,5 @@ T = {
    ('Does a stretch ceiling smell?', 'Right after installation the membrane can have a faint smell. It usually goes away within a few days if you air the room.')]),
 },
 }
+from rad_i18n_dec import T_DEC
+T.update(T_DEC)

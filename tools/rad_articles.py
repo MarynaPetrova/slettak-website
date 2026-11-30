@@ -176,3 +176,5 @@ faq=[
 
 from rad_articles_extra import EXTRA
 ARTICLES = ARTICLES + EXTRA
+from rad_articles_dec import DEC
+ARTICLES = ARTICLES + DEC

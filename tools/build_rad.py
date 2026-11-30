@@ -98,7 +98,12 @@ def build_article(a):
     src_html = ''
     if a.get('sources'):
         src_html = '<p class="rsrc"><strong>Kilder:</strong> ' + ' · '.join(f'<a href="{u}" target="_blank" rel="noopener">{e(n)}</a>' for n, u in a['sources']) + '. Teksten er skrevet av TakNova.</p>'
-    related = [c for c in all_cards() if c['url'] in a['related']]
+    from rad_scene import pick_cards
+    pool = all_cards()
+    first = [next(c for c in pool if c['url'] == u) for u in a['related'] if any(c['url'] == u for c in pool)]
+    same_cat = sorted([c for c in pool if c['cat'] == a['cat'] and c['url'] != f'/rad/{a["slug"]}/'], key=lambda c: not c['new'])
+    rest = [c for c in pool if c['url'] != f'/rad/{a["slug"]}/']
+    related = pick_cards(first + same_cat + rest, [a['image']], 4)
     rel_html = ''.join(card(c) for c in related)
     page = head(a['title'], a['desc'], url, a['image'], [art_ld, bc_ld, faq_ld])
     page += f'''<main class="lp rart">{nav}<p class="rmeta"><a href="/rad/#{a['cat']}">{e(CATEGORIES[a['cat']])}</a> · {mins} min lesing · Oppdatert {a.get('date_text', '22. november 2026')}</p>
