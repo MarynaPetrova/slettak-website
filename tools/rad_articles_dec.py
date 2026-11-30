@@ -66,8 +66,8 @@ faq=[
 ]),
 # ---------------------------------------------------------------- bad
 dict(D,
-slug='tak-pa-bad', cat='bad', image='/spotlights.jpg',
-alt='Bad med spotter i et hvitt tak',
+slug='tak-pa-bad', cat='bad', image='/eksempler/bad-blankt-tak-servant.jpg',
+alt='Bad med blankt hvitt strekktak og spotter over servanten',
 title='Hvilket tak på badet? Maling, panel, plater eller strekktak | TakNova',
 desc='Skal du fornye taket på badet? Slik skiller maling, panel, våtromsplater og strekktak seg på fukt, tid og vedlikehold, og hva du må passe på uansett løsning.',
 h1='Hvilket tak på badet? Maling, panel, plater eller strekktak',
