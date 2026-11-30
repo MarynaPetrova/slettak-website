@@ -166,3 +166,72 @@ T_DEC = {
  faq=[('How do you light a narrow hallway?', 'Spread the light lengthwise with several spotlights or a light line, and light the walls so the hallway feels wider.'),
       ('What lighting suits an entrance?', 'Good light at the mirror and where you put on your coat, ideally from the side. A motion sensor is practical.')])},
 }
+
+T_DEC.update({
+'interiortips-stue': {'image': '/eksempler/B-lysramme-lysekrone.jpg', 'date': '2026-11-30', 'en': dict(
+ slug='living-room-interior-tips', updated=U,
+ title='Living room interior tips: 7 ways to make your living room lighter and calmer | TakNova',
+ desc='Living room interior tips that work all year: colours, layered lighting, textiles, fewer things and the ceiling as the largest surface in the room.',
+ h1='Living room interior tips: 7 ways to make it lighter and calmer', card='Living room interior tips',
+ hint='For example: want light lines and a new ceiling in the living room, about 30 m²',
+ lead='The living room is the room we use most and the one we most often want to change. You do not need a new sofa to make it feel new. Here are seven changes that make the room lighter and calmer, from what you can do tonight to what takes a day.',
+ short='<ul><li>Choose a calm base colour and repeat two or three colours around the room.</li><li>Light the room in layers: general light, reading light and mood light.</li><li>Textiles soften echo and make the room cosier.</li><li>Clear the surfaces. Fewer things, more calm.</li><li>The ceiling is the largest surface in the room. A smooth ceiling with built-in light changes the room more than many expect.</li></ul>',
+ body="""<h2>1. A calm base colour</h2>
+<p>Choose a light, warm colour for the walls and repeat two or three colours in cushions, throws and pictures. The room then hangs together. Many colours on small surfaces make a living room restless.</p>
+<h2>2. Layered lighting</h2>
+<p>One ceiling lamp in the middle gives harsh light in the centre and dark corners. Use several light sources instead: general light, a reading light by the sofa and mood light on shelves and walls.</p>
+<h2>3. Textiles</h2>
+<p>Rugs, curtains and cushions make the room cosier and soften echo in a living room with hard surfaces. Natural materials such as wool and linen suit Norwegian homes well.</p>
+<h2>4. Fewer things on the surfaces</h2>
+<p>Gather small items in baskets and drawers and leave some surfaces empty. It is the cheapest change on this list and gives the most calm.</p>
+<h2>5. Furniture away from the walls</h2>
+<p>Pull the sofa slightly away from the wall and create a seating group around a table. The room works better than when everything lines the walls.</p>
+<h2>6. Plants and natural materials</h2>
+<p>Plants, wood and stone bring life to the room, especially in the dark part of the year.</p>
+<h2>7. Do not forget the ceiling</h2>
+<p>The ceiling is the largest continuous surface in the living room and the one we think about least. Cracks, stains and old joints drag the room down even if everything else is new. A smooth ceiling with hidden LED or light lines gives more even light and a calmer room. A stretch ceiling in a normal living room is usually finished in one day, without filling or painting.</p>""",
+ faq=[('How can I make my living room feel lighter?', 'Use light, warm colours, layered lighting and light on the walls. A smooth, light ceiling reflects more light than a dark or uneven one.'),
+      ('How can the ceiling change a living room?', 'It is the largest surface in the room. A smooth ceiling with built-in light gives more even light and a calmer room.')])},
+
+'skandinavisk-interior': {'image': '/eksempler/A-mansard-lyslinjer.jpg', 'date': '2026-11-30', 'en': dict(
+ slug='scandinavian-interior-style', updated=U,
+ title='Scandinavian interior style: light, materials and a calm ceiling | TakNova',
+ desc='What defines Scandinavian interior style? Light surfaces, natural materials, function and good lighting in the dark season. How to bring the style home, from floor to ceiling.',
+ h1='Scandinavian interior style: light, materials and a calm ceiling', card='Scandinavian interior style',
+ hint='For example: want a smooth white ceiling with hidden LED, about 25 m²',
+ lead='Scandinavian interior style is about rooms that are light, simple and good to live in. It grew up in countries with long, dark winters, which is why light plays a leading role. Here is what defines the style and how to bring it into your home.',
+ short='<ul><li>Light walls and ceilings that reflect daylight.</li><li>Natural materials: pale wood, wool, linen and stone.</li><li>Few, functional pieces of furniture and tidy surfaces.</li><li>Plenty of light in the dark season, from several sources.</li><li>A smooth, light ceiling without joints suits the style.</li></ul>',
+ body="""<h2>Light surfaces</h2>
+<p>White and light, warm colours on walls and ceilings let daylight reach further into the room, which matters in winter. Many people choose an off-white rather than a stark white so the room does not feel cold.</p>
+<h2>Natural materials</h2>
+<p>Pale wood on floors and furniture, wool and linen in textiles, and some stone or ceramics. The materials add warmth to an otherwise light, simple room.</p>
+<h2>Function and calm</h2>
+<p>Furniture is there to be used, with space around it. Few things on display and good storage give the calm look the style is known for.</p>
+<h2>Light in the dark season</h2>
+<p>Scandinavian homes spread light across many sources: window lamps, reading lamps, light on shelves and candles. The general light should be soft and glare-free. Hidden LED along the walls or light lines in the ceiling give even light without lamps taking up space.</p>
+<h2>The ceiling in a Scandinavian room</h2>
+<p>In a style built on light, calm surfaces, a cracked or stained ceiling stands out. A smooth white ceiling without joints suits the style, and a matt finish looks like a freshly painted ceiling. A stretch ceiling is fitted below the old one, and lights can be built into the membrane.</p>""",
+ faq=[('What defines Scandinavian interior style?', 'Light surfaces, natural materials such as wood, wool and linen, few functional pieces of furniture and plenty of light from several sources.'),
+      ('Does a stretch ceiling suit Scandinavian style?', 'Yes. A matt white stretch ceiling gives a smooth, calm surface, and lights can be built into the membrane.')])},
+
+'interiortips-kjokken': {'image': '/eksempler/kjokken-oy-lyslinjer.jpg', 'date': '2026-11-30', 'en': dict(
+ slug='kitchen-interior-tips', updated=U,
+ title='Kitchen interior tips: light, colours and a ceiling that lifts the room | TakNova',
+ desc='Kitchen interior tips without replacing the whole kitchen: task lighting over the worktop, light over the island and table, colours, tidy surfaces and a ceiling that handles steam.',
+ h1='Kitchen interior tips: light, colours and a ceiling that lifts the room', card='Kitchen interior tips',
+ hint='For example: 15 m² kitchen, want light lines over the island',
+ lead='A new kitchen is a big investment. Much of what makes a kitchen pleasant to be in, though, comes down to light, colours and surfaces. Here are changes that lift the kitchen without replacing the cabinets and worktops.',
+ short='<ul><li>Good task lighting over the worktop matters more than a pretty ceiling lamp.</li><li>Light over the island and dining table separates work and gathering.</li><li>New fronts or handles and clear worktops change a lot.</li><li>The kitchen ceiling gets steam and grease. Choose a surface that handles it and is easy to keep clean.</li></ul>',
+ body="""<h2>Task light where you work</h2>
+<p>If you stand in your own shadow when you chop, the light is in the wrong place. Lights under the wall cabinets and spotlights slightly out from the cabinets put light straight on the worktop.</p>
+<h2>Light over the island and table</h2>
+<p>Pendants or a light line over the kitchen island mark the work area. Over the dining table, a dimmable lamp lets the kitchen become a calm place to eat in the evening.</p>
+<h2>Colours and fronts</h2>
+<p>New fronts, painted cabinet doors or new handles can change the look without replacing the carcasses. Choose a colour that suits the floor and worktop, and keep the rest of the room calmer.</p>
+<h2>Clear worktops</h2>
+<p>Keep out only what you use every day. Appliances you rarely use go in the cupboards. You get more space to work and a calmer room.</p>
+<h2>The kitchen ceiling</h2>
+<p>The kitchen ceiling takes steam and grease from cooking, and above the hob it often yellows or stains. A painted ceiling has to be washed and repainted regularly. A stretch ceiling does not absorb moisture, never needs painting and can be wiped clean. Light lines and spotlights can be built into the membrane, and a normal kitchen is usually finished in one day.</p>""",
+ faq=[('How do I get better light in the kitchen?', 'Task light over the worktop, ideally under the wall cabinets, light over the island and a dimmable lamp over the dining table.'),
+      ('Which ceiling suits a kitchen?', 'A surface that handles steam and grease and is easy to keep clean. A stretch ceiling does not absorb moisture and never needs painting.')])},
+})

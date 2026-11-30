@@ -2968,3 +2968,20 @@ html body .lang { font-family: var(--taknova-font, "DM Sans", Arial, sans-serif)
 .lang-more-list{position:absolute;top:calc(100% + 10px);right:-8px;z-index:60;min-width:150px;background:#fff;color:#111b1d;border:1px solid rgba(0,0,0,.1);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.12);padding:6px;display:flex;flex-direction:column}
 .lang-more-list a{padding:8px 12px;border-radius:12px;text-decoration:none;font-size:.9rem;font-weight:500;color:inherit}
 .lang-more-list a:hover{background:#f0eeea}
+
+/* Header: menu never overlaps logo or phone (30.11). The menu takes the free
+   middle column and wraps between links instead of spilling sideways. */
+@media (min-width: 851px) {
+  .top .nav { grid-template-columns: auto minmax(0, 1fr) auto auto auto; }
+  .top .nav:not(:has(.header-phone)) { grid-template-columns: auto minmax(0, 1fr) auto auto; }
+  .top .nav nav { min-width: 0; max-width: 100%; flex-wrap: wrap; row-gap: 4px; justify-self: center; }
+}
+@media (min-width: 1200px) and (max-width: 1599px) {
+  .header-phone-number { display: none; }
+  .top .brand .brand-custom-logo { width: clamp(170px, 14vw, 220px); }
+  .top .nav nav { gap: 4px clamp(14px, 1.3vw, 22px); }
+  .top .nav nav a { font-size: clamp(.92rem, 1vw, 1.02rem); }
+}
+@media (min-width: 1600px) {
+  .header-phone-number { display: inline; }
+}

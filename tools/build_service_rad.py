@@ -20,13 +20,13 @@ from rad_scene import SAME_SCENE
 # side -> kategorier i prioritert rekkefølge
 PAGES = {
     'strekktak-bad': ['bad', 'strekktak', 'tak'],
-    'lys-i-taket': ['lys', 'strekktak', 'bolig'],
+    'lys-i-taket': ['lys', 'interior', 'strekktak'],
     'strekktak-barnerom': ['lys', 'strekktak', 'tak'],
-    'pusse-opp-tak': ['tak', 'strekktak', 'bad'],
+    'pusse-opp-tak': ['tak', 'interior', 'strekktak'],
     'senke-taket': ['tak', 'strekktak', 'lys'],
     'strekktak-bygard-oslo': ['tak', 'strekktak', 'lys'],
     'oppussing-etter-boligkjop': ['bolig', 'tak', 'lys'],
-    'hva-er-strekktak': ['strekktak', 'tak', 'bad', 'lys'],
+    'hva-er-strekktak': ['strekktak', 'interior', 'tak', 'bad'],
     'strekktak-pris': ['strekktak', 'tak', 'lys'],
     'strekktak-oslo': ['strekktak', 'tak', 'lys', 'bad'],
     'strekktak-asker': ['strekktak', 'lys', 'tak', 'bad'],
