@@ -153,3 +153,5 @@ T = {
 }
 from rad_i18n_dec import T_DEC
 T.update(T_DEC)
+from rad_i18n_des import T_DES
+T.update(T_DES)

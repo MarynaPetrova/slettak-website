@@ -97,4 +97,61 @@ faq=[
 ('Hvor mye senkes taket med strekktak?', 'Noen centimeter. Med innebygde spotter eller lyslinjer trengs mer plass. Det avhenger av lyset du velger, og vi måler det på befaringen.'),
 ('Lukter strekktak?', 'Rett etter montering kan duken ha en svak lukt. Den forsvinner vanligvis i løpet av noen dager når du lufter.'),
 ]),
+# ---------------------------------------------------------------- 01.12
+dict(
+slug='speiltak-nye-farger', cat='nytt', image='/eksempler/B-lysramme-lysekrone.jpg',
+date='2026-12-01', date_text='1. desember 2026',
+alt='Strekktak med lysramme og lysekrone som speiles i duken',
+title='Speilblank strekkduk i nye farger: blå og champagne | TakNova',
+desc='Barrisol har lansert speilblanke strekkduker i blått og champagne. Hva det er, hva du bør tenke på, og hva en blank duk kan gjøre i et norsk hjem.',
+h1='Speilblank strekkduk i nye farger: blå og champagne',
+card='Speilduk i blått og champagne', teaser='To nye farger på speilblank strekkduk fra Europa, og hva en blank duk kan gjøre hjemme.',
+form_hint='For eksempel: lurer på blankt tak i gangen, ca. 8 m²',
+sources=[('Barrisol: Blue Mirror and Champagne Mirror', 'https://barrisolusa.com/arrivals/2026/blue-mirror-and-champagne-mirror')],
+related=['/rad/morkt-tak/', '/hva-er-strekktak/', '/rad/strekktak-fordeler-ulemper/', '/strekktak-bad/'],
+lead='Den franske produsenten Barrisol har utvidet serien med speilblanke strekkduker med to nye farger: en dyp blå og en varm champagnetone. Her er hva nyheten går ut på, og hva du bør vite hvis du liker tanken på et tak som glinser.',
+short='<ul><li>Barrisol har lansert Blue Mirror og Champagne Mirror, to nye farger i serien med speilblanke duker.</li><li>Duken speiler rommet, og produsenten skriver at den får rommet til å virke større.</li><li>Produsenten nevner hotellresepsjoner, butikker og eksklusive boliger som bruksområder.</li><li>Et speiltak viser alt i rommet, også lamper og rot. Lys og møblering må planlegges.</li></ul>',
+body="""<h2>Hva er nytt?</h2>
+<p>Speilblanke strekkduker har vært på markedet i mange år, mest i sølv og noen få metallfarger. Nå har Barrisol lagt til to nye farger i serien: Blue Mirror, en dyp og blank blåtone, og Champagne Mirror, en varm, gyllen tone. Ifølge produsenten har de nye fargene de samme tekniske egenskapene som resten av speilserien.</p>
+<p>Barrisol retter nyheten mot arkitekter og interiørarkitekter og nevner hotellresepsjoner, butikker og eksklusive boliger. Med farge i speilflaten kan taket gi rommet en tone, i tillegg til refleksen.</p>
+<h2>Hva du bør tenke på</h2>
+<p>Et speiltak viser det som er under det. Lamper, spotter, ledninger, bokhyller og rot blir med i speilbildet. Derfor bør lyset planlegges nøye, og det passer best i rom med rolig møblering.</p>
+<p>En farget speilflate kan se forskjellig ut i dagslys og om kvelden. Champagne blir varmere i gult lys, blått kan bli mørkere enn du venter i et rom med lite dagslys. Be om en fysisk prøve og se den i ditt eget rom før du bestemmer deg.</p>
+<h2>Vår kommentar</h2>
+<p>For de fleste norske hjem er et helt speilblankt tak mye. Liker du effekten, kan en blank duk i et mindre rom gi noe av det samme: taket reflekterer lyset, og rommet virker høyere. Det fungerer ofte godt i en gang, på et bad eller i et rom med lav takhøyde.</p>
+<p>Om akkurat disse speilfargene kan leveres og monteres hos deg, må vi undersøke for hvert prosjekt. Spør gjerne på befaringen. Da tar vi med prøver av duker vi har, og sier ærlig hva som passer i rommet ditt.</p>""",
+faq=[
+('Hva er et speiltak?', 'Et strekktak med en speilblank duk som reflekterer rommet. Det brukes mest i hoteller, butikker og enkelte boliger.'),
+('Får et blankt tak rommet til å virke høyere?', 'En blank duk reflekterer lys og deler av rommet, og mange opplever at rommet virker høyere. Hvor mye, avhenger av lyset og rommet.'),
+('Kan dere montere speilduk i farger?', 'Det må vurderes for hvert prosjekt. På befaringen viser vi prøver av blanke duker og sier hva som kan leveres til ditt rom.'),
+]),
+dict(
+slug='julebelysning-stue', cat='lys', image='/eksempler/lyslinjer-trekant.jpg',
+date='2026-12-01', date_text='1. desember 2026',
+alt='Strekktak med lyslinjer og skjult LED langs kanten',
+title='Lys til jul: stemning i stua uten ledninger overalt | TakNova',
+desc='Slik får du julestemning med færre skjøteledninger: varmt lys, dimmer, batterilys og tidsbryter. Pluss enkle regler for trygge julelys og røykvarslerdagen 1. desember.',
+h1='Lys til jul: stemning i stua uten ledninger overalt',
+card='Lys til jul uten ledningskaos', teaser='Varmt lys, færre skjøteledninger og trygge julelys. Og hva du gjør med stua som er mørk også i januar.',
+form_hint='For eksempel: vil ha skjult LED og lyslinjer i stua, ca. 30 m²',
+related=['/rad/belysning-stue/', '/lys-i-taket/', '/rad/spotter-i-taket/', '/hva-er-strekktak/'],
+lead='I desember henger mange opp lysslynger, stjerner og lysestaker i hvert vindu. Ofte ender det med en skjøteledning bak sofaen, en til under teppet og en stikkontakt som er full. Her er hvordan du får god julestemning med færre ledninger, og hva som er trygt.',
+short='<ul><li>Skru ned taklyset om kvelden og la lamper i lav høyde og varme pærer lage stemningen.</li><li>Samle julelysene på få steder, og bruk batterilys der det ikke finnes stikkontakt.</li><li>Sett vinduslysene på tidsbryter eller smartplugg.</li><li>Test røykvarslerne 1. desember, legg aldri skjøteledning under teppet, og la aldri levende lys stå uten tilsyn.</li></ul>',
+body="""<h2>Begynn med lyset du allerede har</h2>
+<p>Et sterkt taklys midt i rommet tar mye av stemningen fra julelysene. Skru det ned eller av om kvelden, og la lamper i lav høyde gjøre jobben: en gulvlampe i hjørnet, en bordlampe i vinduet, et par lys i bokhylla. Har taklampen dimmer, bruk den.</p>
+<p>Velg pærer med varmt, gulhvitt lys. På pakken står det ofte 2700 kelvin eller lavere. Kaldt, blåhvitt lys passer på kjøkkenbenken, men gjør stua kjølig en desemberkveld.</p>
+<h2>Færre ledninger, mer ro</h2>
+<ul><li><strong>Samle lysene.</strong> En lysslynge i ett vindu og noen lys på spisebordet gir ofte mer stemning enn lys på hver flate.</li><li><strong>Bruk batteri der det mangler kontakt.</strong> Lysslynger og LED-lys med batteri og innebygd timer finnes i de fleste butikker.</li><li><strong>Automatiser vinduslysene.</strong> Med tidsbryter eller smartplugg slår de seg av og på selv, og du slipper å krype bak sofaen hver kveld.</li><li><strong>Fest ledningen pent.</strong> Små klips langs vinduskarmen eller listen holder ledningen på plass og skader ikke overflaten slik tape kan gjøre.</li></ul>
+<h2>Trygge julelys</h2>
+<p>1. desember er røykvarslerdagen i Norge. Trykk på testknappen på alle røykvarslerne, og bytt batteri hvis du er usikker på når det ble gjort sist. Noen enkle regler for resten av måneden:</p>
+<ul><li>Legg aldri skjøteledninger under tepper. Ledningen kan bli varm eller skadet uten at du ser det.</li><li>Koble ikke flere skjøteledninger etter hverandre.</li><li>Bruk lysslynger som er merket for utendørs bruk på balkongen og i hagen.</li><li>Kast lysslynger med skadet ledning eller løse pærer.</li><li>La aldri levende lys stå uten tilsyn, og hold dem unna gardiner og grankvister.</li></ul>
+<h2>Lys som blir stående etter jul</h2>
+<p>Mange oppdager i desember at stua mangler lys. Julelysene skjuler det i noen uker, men i januar er rommet like mørkt igjen. Da lønner det seg å planlegge lys som blir en del av rommet: skjult LED langs veggene, lyslinjer i taket eller spotter over sofaen og spisebordet. Med dimmer gir det samme lyset godt arbeidslys en vanlig tirsdag og rolig stemning på julaften.</p>
+<p>I et strekktak felles lyset rett inn i duken, og ledningene ligger skjult over den. Du slipper kasser og kabler på veggene. En elektriker kobler lyset. Vil du ha det på plass til neste mørketid, er det lurt å begynne å planlegge tidlig. Les mer i <a href="/rad/belysning-stue/">Belysning i stua</a> og <a href="/lys-i-taket/">Lys i taket</a>.</p>""",
+faq=[
+('Hvordan får jeg julestemning uten mange ledninger?', 'Samle lysene på få steder, bruk batterilys der det ikke finnes stikkontakt, og sett vinduslysene på tidsbryter eller smartplugg.'),
+('Kan jeg legge skjøteledning under teppet?', 'Nei, det frarådes. Ledningen kan bli varm eller skadet når noen går på den, uten at du ser det.'),
+('Hvilket lys gir best julestemning?', 'Varmt, gulhvitt lys. Se etter 2700 kelvin eller lavere på pakken, og bruk dimmer der du kan.'),
+('Når bør jeg teste røykvarsleren?', '1. desember er røykvarslerdagen i Norge. Test alle røykvarslerne da, og gjerne jevnlig resten av året.'),
+]),
 ]
