@@ -97,4 +97,34 @@ faq=[
 ('Hvor mye senkes taket med strekktak?', 'Noen centimeter. Med innebygde spotter eller lyslinjer trengs mer plass. Det avhenger av lyset du velger, og vi måler det på befaringen.'),
 ('Lukter strekktak?', 'Rett etter montering kan duken ha en svak lukt. Den forsvinner vanligvis i løpet av noen dager når du lufter.'),
 ]),
+dict(
+slug='speilblankt-strekktak-bla-champagne', cat='nytt', image='/eksempler/B-lysramme-lysekrone.jpg',
+alt='Tak med lysramme og lysekrone som speiler seg i takflaten',
+date='2026-12-15', date_text='15. desember 2026',
+title='Speilblanke strekktak i blått og champagne: ny farge fra Barrisol | TakNova',
+desc='Barrisol har lagt to nye farger til speilserien sin: en dyp blå og en varm champagne. Hva et speilblankt strekktak er, og når det passer i et norsk hjem.',
+h1='Speilblanke strekktak i blått og champagne',
+card='Speiltak i blått og champagne', teaser='Barrisol har lansert to nye farger i speilserien. Hva et speilblankt tak gjør med rommet, og når det passer hjemme.',
+form_hint='For eksempel: lav stue som skal virke høyere, eller bad uten vindu',
+sources=[('Barrisol: Blue Mirror and Champagne Mirror', 'https://barrisol.com/en-ca/arrivals/2026/blue-mirror-and-champagne-mirror'), ('Barrisol: oversikt over nyheter', 'https://barrisol.com/en-ca/news')],
+related=['/rad/morkt-tak/', '/rad/belysning-stue/', '/hva-er-strekktak/', '/strekktak-pris/'],
+lead='Den franske produsenten Barrisol har i høst lagt to nye farger til speilserien sin. Blue Mirror er en dyp blå, og Champagne Mirror er en varm, lys gullton. Begge gir et tak som speiler rommet under seg.',
+short='<ul><li>Barrisol har lansert to nye farger i Mirror-serien: Blue Mirror og Champagne Mirror.</li><li>Et speilblankt tak reflekterer rommet og lyset, så rommet ser høyere ut.</li><li>Produsenten nevner hotellobbyer, butikker og eksklusive boliger som bruksområder.</li><li>Speiltak krever ryddig rom og godt planlagt lys, fordi taket viser alt som er under det.</li></ul>',
+body="""<h2>Hva er nytt?</h2>
+<p>Barrisol har hatt en speilserie i mange år, mest i sølv og andre metalltoner. Nå kommer to nye farger. Blue Mirror er mørk og dyp, Champagne Mirror er varm og myk. Ifølge produsenten har de samme tekniske egenskaper som resten av serien. Barrisol har ikke publisert egne tall for refleksjon på nyhetssiden.</p>
+<p>Lanseringen passer inn i det vi ser hos flere produsenter: taket blir en designflate med egen farge, glans og lys.</p>
+<h2>Hva gjør et speilblankt tak med rommet?</h2>
+<p>Et blankt tak speiler det som er i rommet. Møbler, lamper og vinduer dukker opp en gang til i taket, og øyet leser rommet som høyere. Jo blankere duken er, jo tydeligere blir speilbildet. En farget speilflate gir i tillegg en tone til hele rommet: blått blir kjølig og dypt, champagne blir varmt.</p>
+<p>Ulempen følger av det samme. Taket viser alt. Rot, ledninger og ujevne vegger blir synlige to ganger. Lyset må også planlegges, ellers ser du lyspunktene speilet i taket som blanke prikker.</p>
+<h2>Når passer det i en norsk bolig?</h2>
+<p>Speiltak passer best i rom der du vil ha en effekt: en gang uten vindu, et lite bad, en spisestue med lysekrone eller en bar i kjelleren. I en stor stue med mye møbler kan det bli urolig. Mange velger derfor et speilfelt i en del av taket, for eksempel over spisebordet, og matt duk rundt.</p>
+<h2>Vår kommentar</h2>
+<p>Vi monterer blanke strekktak i flere farger, og et blankt tak gir mye av den samme effekten som en speilduk. Om akkurat disse nye fargene fra Barrisol kan leveres til ditt prosjekt, må vi sjekke for hver bestilling. Vi lover det ikke på forhånd.</p>
+<p>Lurer du på om et blankt eller speilende tak passer hos deg, nevn det når du bestiller befaring. Vi ser på rommet, lyset og møblene, og sier ærlig om det blir fint eller for mye.</p>""",
+faq=[
+('Hva er et speilblankt strekktak?', 'Et strekktak med en duk som er så blank at den speiler rommet nesten som et speil. Rommet ser høyere ut fordi taket viser møbler og lys en gang til.'),
+('Er blankt tak og speiltak det samme?', 'Ikke helt. Et vanlig blankt strekktak speiler rommet, men bildet er mykere. En speilduk gir et skarpere speilbilde.'),
+('Passer speiltak på bad?', 'Det kan gi et lite bad uten vindu mer dybde. Lyset må planlegges godt, og rommet bør være ryddig, fordi taket viser det som er under.'),
+('Kan TakNova montere Blue Mirror og Champagne Mirror?', 'Det må vi sjekke for hvert prosjekt. Vi monterer blanke strekktak i flere farger, og på befaringen ser vi hva som passer i rommet ditt.'),
+]),
 ]
