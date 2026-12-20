@@ -70,9 +70,9 @@ faq=[
 dict(
 slug='belysning-stue', cat='lys', image='/eksempler/stue-lyslinjer.jpg',
 alt='Stue med lyslinjer i et hvitt tak',
-title='Belysning i stua: slik får du nok lys i mørketiden | TakNova',
-desc='Én taklampe midt i rommet gir sjelden godt lys. Slik planlegger du lys i lag, velger riktig fargetemperatur og bruker taket til spotter, lyslinjer og skjult LED.',
-h1='Belysning i stua: slik får du nok lys i mørketiden',
+title='Lyssetting i stua: slik får du nok lys i mørketiden | TakNova',
+desc='Én taklampe midt i rommet gir sjelden god lyssetting i stua. Slik planlegger du lys i lag, velger riktig fargetemperatur og bruker taket til spotter, lyslinjer og skjult LED.',
+h1='Lyssetting i stua: slik får du nok lys i mørketiden',
 card='Belysning i stua', teaser='Lys i lag, riktig fargetemperatur og hvordan taket kan gjøre stua lysere fra november til februar.',
 form_hint='For eksempel: vil ha lyslinjer i stua, ca. 30 m²',
 related=['/lys-i-taket/', '/strekktak-barnerom/', '/rad/sprekker-i-taket/', '/hva-er-strekktak/'],

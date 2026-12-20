@@ -36,7 +36,8 @@ NO_COLS = {
                   ('Pusse opp taket', '/pusse-opp-tak/'), ('Tak i bygårdsleilighet', '/strekktak-bygard-oslo/'),
                   ('Tak i kontor og butikk', '/strekktak-kontor/'), ('Nytt tak før innflytting', '/oppussing-etter-boligkjop/')],
     'Områder': [('Strekktak i Oslo', '/strekktak-oslo/'), ('Strekktak i Asker', '/strekktak-asker/'),
-                ('Strekktak i Bærum', '/strekktak-baerum/'), ('Strekktak i Akershus', '/strekktak-akershus/')],
+                ('Strekktak i Bærum', '/strekktak-baerum/'), ('Strekktak i Drammen', '/strekktak-drammen/'),
+                ('Strekktak i Akershus', '/strekktak-akershus/')],
 }
 EN_COLS = {
     'Services': [('Stretch ceilings in Oslo and Akershus', '/en'), ('Ceiling renovation in Oslo', '/ceiling-renovation-oslo/')],
